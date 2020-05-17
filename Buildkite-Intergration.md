@@ -10,4 +10,4 @@ Reference this GitHub repo address (git@github.com:robbalmbra/RomBuilder.git) wh
 
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/pipeline1.png)
 
-Continue by pressing 'Create Pipeline' at the bottom of the page. Skip the 'GitHub Webhook Setup' on the next page is this isn't necessary for the building process.
+Continue by pressing 'Create Pipeline' at the bottom of the page. Skip the 'GitHub Webhook Setup' on the next page as this isn't necessary for the building process. Alter the pipeline settings by clicking 'Pipeline Settings' on the selected build.
