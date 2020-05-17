@@ -16,4 +16,4 @@ It is necessary to click `Convert to YAML Steps` as this give us better control 
 
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/pipeline2.png)
 
-Note: Make sure target exists and points to an active agent, it can be defined as `target=machine`
+Note: Make sure target exists and points to an active agent, it can be defined as `target=machine` - whereby machine is the tag name for the agent.
