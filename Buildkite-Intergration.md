@@ -5,3 +5,7 @@ The necessary steps to setup, config and build ROMS using the RomBuilder git rep
 Follow the necessary steps on https://buildkite.com/organizations/rob-roms/agents, to install the Buildkite-agent on the selected platform. Alternatively run [scripts/setup-buildtools.sh](https://github.com/robbalmbra/RomBuilder/blob/master/scripts/setup-buildtools.sh) on linux platforms to install the required software and agent to the selected device.
 
 #### Pipeline setup
+
+Reference this GitHub repo address (git@github.com:robbalmbra/RomBuilder.git) when creating a new pipeline in Buildkite
+
+![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/pipeline1.png)
