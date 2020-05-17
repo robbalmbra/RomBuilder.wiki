@@ -15,3 +15,5 @@ Continue by pressing 'Create Pipeline' at the bottom of the page. Skip the 'GitH
 It is necessary to click `Convert to YAML Steps` as this give us better control over the building process. Below shows generic build steps to build a ROM, this may differ over different builds, Refer to [docker/](https://github.com/robbalmbra/RomBuilder/tree/master/docker) for specific build options that can be defined within the YAML steps.
 
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/pipeline2.png)
+
+Note: Make sure target exists and points to an active agent, it can be defined as `target=machine`
