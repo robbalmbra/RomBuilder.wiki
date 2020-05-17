@@ -23,3 +23,5 @@ Note: Make sure target exists and points to an active agent, it can be defined a
 A build can be initiated from the main dashboard, this will display the log output from the script and any errors that may arise, an example is shown below of the log output.
 
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/build1.png)
+
+![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/build2.png)
