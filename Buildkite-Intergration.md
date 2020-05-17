@@ -9,3 +9,5 @@ Follow the necessary steps on https://buildkite.com/organizations/rob-roms/agent
 Reference this GitHub repo address (git@github.com:robbalmbra/RomBuilder.git) when creating a new pipeline in Buildkite
 
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/pipeline1.png)
+
+Continue by pressing 'Create Pipeline' at the bottom of the page. Skip the 'GitHub Webhook Setup' on the next page is this isn't necessary for the building process.
