@@ -6,7 +6,7 @@ Follow the necessary steps on https://buildkite.com/organizations/rob-roms/agent
 
 #### Pipeline setup
 
-Reference this GitHub repo address (git@github.com:robbalmbra/RomBuilder.git) when creating a new pipeline in Buildkite
+Reference this GitHub repo address (https://github.com/robbalmbra/RomBuilder.git) when creating a new pipeline in Buildkite
 
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/pipeline1.png)
 
