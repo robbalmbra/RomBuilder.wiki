@@ -27,3 +27,8 @@ A build can be initiated from the main dashboard, this will display the log outp
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/build1.png)
 
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/build2.png)
+
+## Private config
+As some users may want to make pipelines public, it may reveal sensitive data to users. Too combat this a private config can be set in $HOME/rom.env, whereby holding sensitive data that is not shown within the pipeline. An example of the format of each variable is shown below, refer to the documentation for build variables.
+
+![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/rom.env.png)
