@@ -29,6 +29,6 @@ A build can be initiated from the main dashboard, this will display the log outp
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/build2.png)
 
 #### Private config
-As some users may want to make pipelines public, it may reveal sensitive data to users. Too combat this, a private config can be set in $HOME/rom.env, whereby holding sensitive data that is not shown within the pipeline. An example of the format used for each variable is shown below, refer to the documentation for various build variables. The private config is also supported with cloud platforms; ec2 and gcloud.
+As some users may want to make pipelines public, it may reveal sensitive data to users. Too combat this, a private config can be set in $HOME/rom.env, whereby holding sensitive data that is not shown within the pipeline. An example of the format used for each variable is shown below, refer to the [documentation](https://github.com/robbalmbra/RomBuilder/blob/master/docker/README.md) for various build variables. The private config is also supported with cloud platforms; ec2 and gcloud.
 
 ![](https://raw.githubusercontent.com/robbalmbra/RomBuilder/master/images/home.env.png)
